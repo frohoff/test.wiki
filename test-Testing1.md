@@ -1,1 +1,1 @@
-testing
+testing [[parent/child]]
